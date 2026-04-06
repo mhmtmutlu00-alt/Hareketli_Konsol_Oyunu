@@ -1,0 +1,14 @@
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\bin\Debug\net10.0\Hareketli Konsol Oyunu.exe
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\bin\Debug\net10.0\Hareketli Konsol Oyunu.deps.json
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\bin\Debug\net10.0\Hareketli Konsol Oyunu.runtimeconfig.json
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\bin\Debug\net10.0\Hareketli Konsol Oyunu.dll
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\bin\Debug\net10.0\Hareketli Konsol Oyunu.pdb
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\obj\Debug\net10.0\Hareketli Konsol Oyunu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\obj\Debug\net10.0\Hareketli Konsol Oyunu.AssemblyInfoInputs.cache
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\obj\Debug\net10.0\Hareketli Konsol Oyunu.AssemblyInfo.cs
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\obj\Debug\net10.0\Hareketli Konsol Oyunu.csproj.CoreCompileInputs.cache
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\obj\Debug\net10.0\Hareketli Konsol Oyunu.dll
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\obj\Debug\net10.0\refint\Hareketli Konsol Oyunu.dll
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\obj\Debug\net10.0\Hareketli Konsol Oyunu.pdb
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\obj\Debug\net10.0\Hareketli Konsol Oyunu.genruntimeconfig.cache
+C:\Users\mehme\source\repos\Hareketli Konsol Oyunu\Hareketli Konsol Oyunu\obj\Debug\net10.0\ref\Hareketli Konsol Oyunu.dll

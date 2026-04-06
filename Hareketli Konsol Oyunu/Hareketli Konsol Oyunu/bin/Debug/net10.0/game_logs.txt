@@ -1,0 +1,252 @@
+--- YENI MEKANIK OYUN BASLADI: 6.04.2026 20:00:58 ---
+20:00:58 | UPDATE → itemSpawned x=17 y=13 life=25
+20:00:59 | INPUT → key=RightArrow playerX=21 playerY=10
+20:00:59 | UPDATE → itemSpawned x=25 y=5 life=17
+20:00:59 | INPUT → key=DownArrow playerX=21 playerY=11
+20:00:59 | UPDATE → itemSpawned x=15 y=6 life=20
+20:00:59 | INPUT → key=DownArrow playerX=21 playerY=12
+20:00:59 | UPDATE → itemSpawned x=31 y=4 life=17
+20:00:59 | INPUT → key=DownArrow playerX=21 playerY=13
+20:00:59 | INPUT → key=LeftArrow playerX=20 playerY=13
+20:01:00 | UPDATE → itemSpawned x=37 y=7 life=23
+20:01:00 | INPUT → key=LeftArrow playerX=19 playerY=13
+20:01:00 | INPUT → key=LeftArrow playerX=18 playerY=13
+20:01:00 | INPUT → key=UpArrow playerX=18 playerY=12
+20:01:00 | UPDATE → itemSpawned x=17 y=14 life=13
+20:01:00 | INPUT → key=UpArrow playerX=18 playerY=11
+20:01:01 | INPUT → key=UpArrow playerX=18 playerY=10
+20:01:01 | INPUT → key=LeftArrow playerX=17 playerY=10
+20:01:01 | INPUT → key=DownArrow playerX=17 playerY=11
+20:01:01 | DESPAWN → item expired at x=25 y=5
+20:01:01 | INPUT → key=DownArrow playerX=17 playerY=12
+20:01:01 | INPUT → key=DownArrow playerX=17 playerY=13
+20:01:01 | COLLISION → score=5 x=17 y=13
+20:01:01 | INPUT → key=DownArrow playerX=17 playerY=14
+20:01:01 | DESPAWN → item expired at x=31 y=4
+20:01:01 | COLLISION → score=10 x=17 y=14
+20:01:02 | INPUT → key=DownArrow playerX=17 playerY=15
+20:01:02 | UPDATE → itemSpawned x=32 y=10 life=29
+20:01:02 | INPUT → key=RightArrow playerX=18 playerY=15
+20:01:02 | DESPAWN → item expired at x=15 y=6
+20:01:02 | INPUT → key=RightArrow playerX=19 playerY=15
+20:01:02 | INPUT → key=RightArrow playerX=20 playerY=15
+20:01:02 | INPUT → key=RightArrow playerX=21 playerY=15
+20:01:02 | INPUT → key=RightArrow playerX=22 playerY=15
+20:01:02 | INPUT → key=RightArrow playerX=23 playerY=15
+20:01:03 | INPUT → key=RightArrow playerX=24 playerY=15
+20:01:03 | INPUT → key=RightArrow playerX=25 playerY=15
+20:01:03 | DESPAWN → item expired at x=37 y=7
+20:01:03 | INPUT → key=UpArrow playerX=25 playerY=14
+20:01:03 | UPDATE → itemSpawned x=37 y=10 life=26
+20:01:04 | INPUT → key=UpArrow playerX=25 playerY=13
+20:01:04 | INPUT → key=UpArrow playerX=25 playerY=12
+20:01:04 | INPUT → key=UpArrow playerX=25 playerY=11
+20:01:04 | INPUT → key=UpArrow playerX=25 playerY=10
+20:01:04 | UPDATE → itemSpawned x=38 y=18 life=13
+20:01:04 | INPUT → key=UpArrow playerX=25 playerY=9
+20:01:04 | UPDATE → itemSpawned x=39 y=6 life=25
+20:01:04 | INPUT → key=UpArrow playerX=25 playerY=8
+20:01:05 | INPUT → key=UpArrow playerX=25 playerY=7
+20:01:05 | UPDATE → itemSpawned x=2 y=1 life=15
+20:01:05 | INPUT → key=UpArrow playerX=25 playerY=6
+20:01:05 | UPDATE → itemSpawned x=27 y=0 life=17
+20:01:05 | INPUT → key=UpArrow playerX=25 playerY=5
+20:01:05 | INPUT → key=UpArrow playerX=25 playerY=4
+20:01:05 | INPUT → key=UpArrow playerX=25 playerY=3
+20:01:05 | UPDATE → itemSpawned x=2 y=10 life=10
+20:01:05 | INPUT → key=UpArrow playerX=25 playerY=2
+20:01:05 | UPDATE → itemSpawned x=38 y=4 life=26
+20:01:06 | INPUT → key=UpArrow playerX=25 playerY=1
+20:01:06 | INPUT → key=UpArrow playerX=25 playerY=0
+20:01:06 | DESPAWN → item expired at x=32 y=10
+20:01:06 | DESPAWN → item expired at x=38 y=18
+20:01:06 | INPUT → key=RightArrow playerX=26 playerY=0
+20:01:06 | UPDATE → itemSpawned x=17 y=19 life=22
+20:01:06 | INPUT → key=RightArrow playerX=27 playerY=0
+20:01:06 | UPDATE → itemSpawned x=18 y=3 life=17
+20:01:06 | COLLISION → score=15 x=27 y=0
+20:01:07 | INPUT → key=RightArrow playerX=28 playerY=0
+20:01:07 | INPUT → key=DownArrow playerX=28 playerY=1
+20:01:07 | DESPAWN → item expired at x=2 y=10
+20:01:07 | INPUT → key=RightArrow playerX=29 playerY=1
+20:01:07 | DESPAWN → item expired at x=2 y=1
+20:01:07 | INPUT → key=DownArrow playerX=29 playerY=2
+20:01:07 | INPUT → key=RightArrow playerX=30 playerY=2
+20:01:07 | INPUT → key=RightArrow playerX=31 playerY=2
+20:01:07 | DESPAWN → item expired at x=37 y=10
+20:01:08 | INPUT → key=RightArrow playerX=32 playerY=2
+20:01:08 | INPUT → key=RightArrow playerX=33 playerY=2
+20:01:08 | INPUT → key=RightArrow playerX=34 playerY=2
+20:01:08 | INPUT → key=RightArrow playerX=35 playerY=2
+20:01:08 | INPUT → key=RightArrow playerX=36 playerY=2
+20:01:08 | DESPAWN → item expired at x=39 y=6
+20:01:08 | INPUT → key=RightArrow playerX=37 playerY=2
+20:01:09 | INPUT → key=RightArrow playerX=38 playerY=2
+20:01:09 | UPDATE → itemSpawned x=2 y=13 life=16
+20:01:09 | INPUT → key=RightArrow playerX=39 playerY=2
+20:01:09 | UPDATE → itemSpawned x=21 y=19 life=18
+20:01:09 | DESPAWN → item expired at x=18 y=3
+20:01:09 | DESPAWN → item expired at x=38 y=4
+20:01:10 | UPDATE → itemSpawned x=22 y=14 life=24
+20:01:10 | DESPAWN → item expired at x=17 y=19
+20:01:10 | UPDATE → itemSpawned x=34 y=16 life=27
+20:01:11 | DESPAWN → item expired at x=2 y=13
+20:01:12 | UPDATE → itemSpawned x=18 y=19 life=11
+20:01:12 | DESPAWN → item expired at x=21 y=19
+20:01:12 | UPDATE → itemSpawned x=33 y=17 life=19
+20:01:12 | UPDATE → itemSpawned x=21 y=15 life=16
+20:01:13 | DESPAWN → item expired at x=18 y=19
+20:01:13 | INPUT → key=DownArrow playerX=39 playerY=3
+20:01:13 | INPUT → key=DownArrow playerX=39 playerY=4
+20:01:13 | DESPAWN → item expired at x=22 y=14
+20:01:14 | INPUT → key=LeftArrow playerX=38 playerY=4
+20:01:14 | INPUT → key=DownArrow playerX=38 playerY=5
+20:01:14 | INPUT → key=LeftArrow playerX=37 playerY=5
+20:01:14 | INPUT → key=DownArrow playerX=37 playerY=6
+20:01:14 | INPUT → key=LeftArrow playerX=36 playerY=6
+20:01:14 | INPUT → key=LeftArrow playerX=35 playerY=6
+20:01:15 | INPUT → key=LeftArrow playerX=34 playerY=6
+20:01:15 | UPDATE → itemSpawned x=15 y=7 life=24
+20:01:15 | DESPAWN → item expired at x=34 y=16
+20:01:15 | DESPAWN → item expired at x=21 y=15
+20:01:15 | INPUT → key=LeftArrow playerX=33 playerY=6
+20:01:15 | INPUT → key=LeftArrow playerX=32 playerY=6
+20:01:15 | DESPAWN → item expired at x=33 y=17
+20:01:15 | INPUT → key=LeftArrow playerX=31 playerY=6
+20:01:15 | INPUT → key=DownArrow playerX=31 playerY=7
+20:01:15 | INPUT → key=DownArrow playerX=31 playerY=8
+20:01:16 | INPUT → key=DownArrow playerX=31 playerY=9
+20:01:16 | INPUT → key=DownArrow playerX=31 playerY=10
+20:01:16 | INPUT → key=DownArrow playerX=31 playerY=11
+20:01:16 | INPUT → key=DownArrow playerX=31 playerY=12
+20:01:16 | INPUT → key=DownArrow playerX=31 playerY=13
+20:01:16 | INPUT → key=DownArrow playerX=31 playerY=14
+20:01:16 | INPUT → key=DownArrow playerX=31 playerY=15
+20:01:16 | UPDATE → itemSpawned x=21 y=3 life=17
+20:01:17 | INPUT → key=DownArrow playerX=31 playerY=16
+20:01:17 | INPUT → key=DownArrow playerX=31 playerY=17
+20:01:17 | INPUT → key=DownArrow playerX=31 playerY=18
+20:01:17 | UPDATE → itemSpawned x=5 y=0 life=18
+20:01:17 | INPUT → key=DownArrow playerX=31 playerY=19
+20:01:17 | UPDATE → itemSpawned x=38 y=4 life=22
+20:01:18 | INPUT → key=LeftArrow playerX=30 playerY=19
+20:01:18 | INPUT → key=LeftArrow playerX=29 playerY=19
+20:01:18 | INPUT → key=LeftArrow playerX=28 playerY=19
+20:01:18 | INPUT → key=LeftArrow playerX=27 playerY=19
+20:01:18 | DESPAWN → item expired at x=15 y=7
+20:01:18 | INPUT → key=LeftArrow playerX=26 playerY=19
+20:01:18 | UPDATE → itemSpawned x=7 y=4 life=17
+20:01:19 | INPUT → key=LeftArrow playerX=25 playerY=19
+20:01:19 | INPUT → key=LeftArrow playerX=24 playerY=19
+20:01:19 | INPUT → key=LeftArrow playerX=23 playerY=19
+20:01:20 | INPUT → key=LeftArrow playerX=22 playerY=19
+20:01:20 | UPDATE → itemSpawned x=34 y=11 life=21
+20:01:20 | DESPAWN → item expired at x=21 y=3
+20:01:20 | UPDATE → itemSpawned x=0 y=3 life=29
+20:01:20 | UPDATE → itemSpawned x=6 y=19 life=26
+20:01:20 | DESPAWN → item expired at x=5 y=0
+20:01:21 | INPUT → key=RightArrow playerX=23 playerY=19
+20:01:21 | INPUT → key=LeftArrow playerX=22 playerY=19
+20:01:21 | UPDATE → itemSpawned x=31 y=3 life=22
+20:01:21 | DESPAWN → item expired at x=38 y=4
+20:01:21 | INPUT → key=LeftArrow playerX=21 playerY=19
+20:01:21 | INPUT → key=LeftArrow playerX=20 playerY=19
+20:01:22 | INPUT → key=UpArrow playerX=20 playerY=18
+20:01:22 | DESPAWN → item expired at x=7 y=4
+20:01:22 | INPUT → key=UpArrow playerX=20 playerY=17
+20:01:22 | INPUT → key=LeftArrow playerX=19 playerY=17
+20:01:22 | INPUT → key=UpArrow playerX=19 playerY=16
+20:01:22 | INPUT → key=UpArrow playerX=19 playerY=15
+20:01:22 | INPUT → key=UpArrow playerX=19 playerY=14
+20:01:22 | INPUT → key=LeftArrow playerX=18 playerY=14
+20:01:23 | INPUT → key=UpArrow playerX=18 playerY=13
+20:01:23 | INPUT → key=UpArrow playerX=18 playerY=12
+20:01:23 | DESPAWN → item expired at x=34 y=11
+20:01:23 | INPUT → key=LeftArrow playerX=17 playerY=12
+20:01:23 | INPUT → key=LeftArrow playerX=16 playerY=12
+20:01:23 | INPUT → key=UpArrow playerX=16 playerY=11
+20:01:23 | INPUT → key=UpArrow playerX=16 playerY=10
+20:01:24 | INPUT → key=UpArrow playerX=16 playerY=9
+20:01:24 | INPUT → key=UpArrow playerX=16 playerY=8
+20:01:24 | INPUT → key=UpArrow playerX=16 playerY=7
+20:01:24 | INPUT → key=UpArrow playerX=16 playerY=6
+20:01:24 | INPUT → key=UpArrow playerX=16 playerY=5
+20:01:24 | DESPAWN → item expired at x=0 y=3
+20:01:24 | DESPAWN → item expired at x=6 y=19
+20:01:24 | INPUT → key=UpArrow playerX=16 playerY=4
+20:01:24 | DESPAWN → item expired at x=31 y=3
+20:01:25 | INPUT → key=UpArrow playerX=16 playerY=3
+20:01:25 | INPUT → key=LeftArrow playerX=15 playerY=3
+20:01:25 | INPUT → key=UpArrow playerX=15 playerY=2
+20:01:25 | INPUT → key=LeftArrow playerX=14 playerY=2
+20:01:25 | INPUT → key=LeftArrow playerX=13 playerY=2
+20:01:25 | INPUT → key=LeftArrow playerX=12 playerY=2
+20:01:25 | INPUT → key=RightArrow playerX=13 playerY=2
+20:01:26 | UPDATE → itemSpawned x=33 y=16 life=22
+20:01:26 | UPDATE → itemSpawned x=30 y=14 life=20
+20:01:27 | INPUT → key=DownArrow playerX=13 playerY=3
+20:01:27 | UPDATE → itemSpawned x=35 y=11 life=20
+20:01:27 | INPUT → key=DownArrow playerX=13 playerY=4
+20:01:27 | UPDATE → itemSpawned x=5 y=11 life=28
+20:01:27 | INPUT → key=DownArrow playerX=13 playerY=5
+20:01:27 | INPUT → key=DownArrow playerX=13 playerY=6
+20:01:27 | INPUT → key=DownArrow playerX=13 playerY=7
+20:01:28 | INPUT → key=DownArrow playerX=13 playerY=8
+20:01:28 | UPDATE → itemSpawned x=19 y=15 life=23
+20:01:28 | INPUT → key=DownArrow playerX=13 playerY=9
+20:01:28 | INPUT → key=DownArrow playerX=13 playerY=10
+20:01:28 | INPUT → key=DownArrow playerX=13 playerY=11
+20:01:28 | INPUT → key=DownArrow playerX=13 playerY=12
+20:01:28 | INPUT → key=DownArrow playerX=13 playerY=13
+20:01:29 | INPUT → key=DownArrow playerX=13 playerY=14
+20:01:29 | INPUT → key=DownArrow playerX=13 playerY=15
+20:01:29 | INPUT → key=DownArrow playerX=13 playerY=16
+20:01:29 | INPUT → key=DownArrow playerX=13 playerY=17
+20:01:29 | UPDATE → itemSpawned x=25 y=16 life=18
+20:01:29 | INPUT → key=DownArrow playerX=13 playerY=18
+20:01:29 | DESPAWN → item expired at x=30 y=14
+20:01:29 | INPUT → key=DownArrow playerX=13 playerY=19
+20:01:29 | DESPAWN → item expired at x=33 y=16
+20:01:30 | DESPAWN → item expired at x=35 y=11
+20:01:30 | INPUT → key=RightArrow playerX=14 playerY=19
+20:01:31 | INPUT → key=RightArrow playerX=15 playerY=19
+20:01:31 | INPUT → key=RightArrow playerX=16 playerY=19
+20:01:31 | INPUT → key=RightArrow playerX=17 playerY=19
+20:01:31 | UPDATE → itemSpawned x=10 y=19 life=10
+20:01:31 | INPUT → key=RightArrow playerX=18 playerY=19
+20:01:31 | DESPAWN → item expired at x=19 y=15
+20:01:31 | INPUT → key=RightArrow playerX=19 playerY=19
+20:01:31 | DESPAWN → item expired at x=5 y=11
+20:01:32 | INPUT → key=RightArrow playerX=20 playerY=19
+20:01:32 | INPUT → key=RightArrow playerX=21 playerY=19
+20:01:32 | INPUT → key=RightArrow playerX=22 playerY=19
+20:01:32 | DESPAWN → item expired at x=25 y=16
+20:01:32 | INPUT → key=RightArrow playerX=23 playerY=19
+20:01:32 | UPDATE → itemSpawned x=14 y=16 life=14
+20:01:32 | INPUT → key=RightArrow playerX=24 playerY=19
+20:01:32 | INPUT → key=RightArrow playerX=25 playerY=19
+20:01:32 | UPDATE → itemSpawned x=19 y=11 life=21
+20:01:32 | INPUT → key=RightArrow playerX=26 playerY=19
+20:01:32 | DESPAWN → item expired at x=10 y=19
+20:01:33 | INPUT → key=RightArrow playerX=27 playerY=19
+20:01:33 | INPUT → key=RightArrow playerX=28 playerY=19
+20:01:33 | INPUT → key=RightArrow playerX=29 playerY=19
+20:01:33 | UPDATE → itemSpawned x=20 y=8 life=26
+20:01:33 | INPUT → key=RightArrow playerX=30 playerY=19
+20:01:33 | INPUT → key=RightArrow playerX=31 playerY=19
+20:01:33 | INPUT → key=RightArrow playerX=32 playerY=19
+20:01:34 | INPUT → key=RightArrow playerX=33 playerY=19
+20:01:34 | INPUT → key=RightArrow playerX=34 playerY=19
+20:01:34 | UPDATE → itemSpawned x=10 y=1 life=24
+20:01:34 | INPUT → key=RightArrow playerX=35 playerY=19
+20:01:34 | INPUT → key=RightArrow playerX=36 playerY=19
+20:01:34 | DESPAWN → item expired at x=14 y=16
+20:01:34 | INPUT → key=RightArrow playerX=37 playerY=19
+20:01:34 | INPUT → key=RightArrow playerX=38 playerY=19
+20:01:35 | INPUT → key=RightArrow playerX=39 playerY=19
+20:01:35 | DESPAWN → item expired at x=19 y=11
+20:01:37 | DESPAWN → item expired at x=20 y=8
+20:01:37 | DESPAWN → item expired at x=10 y=1
+20:01:38 | UPDATE → itemSpawned x=32 y=1 life=13
+20:01:39 | UPDATE → itemSpawned x=24 y=13 life=22
+20:01:40 | DESPAWN → item expired at x=32 y=1
